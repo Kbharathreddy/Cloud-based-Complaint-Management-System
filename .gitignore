@@ -10,3 +10,4 @@ scripts/ecr.env
 frontend/node_modules/
 frontend/dist/
 frontend/.env
+docs/REPORT_PPT_METHODOLOGY_RESULTS_DISCUSSION.md
